@@ -1,0 +1,10 @@
+import std.stdio;
+
+void main()
+{
+    int a = 10;
+    int b = 20;
+    int sum = a + b;
+
+    writeln("Sum = ", sum);
+}
